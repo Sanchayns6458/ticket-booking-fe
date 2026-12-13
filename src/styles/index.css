@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+
+  --color-page: #f6f5f2;
+  --color-ink: #17171c;
+  --color-muted: #5c5c66;
+  --color-line: #e4e2dc;
+  --color-line-soft: #efede8;
+  --color-field: #cfccc4;
+  --color-night: #1f1d2b;
+  --color-lilac: #c7c4f5;
+
+  --color-brand: #4338ca;
+  --color-brand-dark: #312e81;
+  --color-brand-soft: #eef0ff;
+
+  --color-success: #14632f;
+  --color-success-soft: #e3f4e8;
+  --color-danger: #a1210f;
+  --color-danger-soft: #fdecea;
+  --color-warning: #7a4300;
+  --color-warning-soft: #fff3da;
+}
+
+@layer base {
+  body {
+    @apply bg-page font-sans text-[15px] text-ink antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand;
+  }
+}
